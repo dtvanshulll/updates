@@ -1,0 +1,5 @@
+{
+  "latest": "0.2.0",
+  "url": "https://github.com/dtvanshulll/updates/releases/download/storyclip-v0.2.0/StoryClip-Setup-0.2.0.exe",
+  "notes": "## What's new in 0.2.0\n- **Notifications** - Telegram pairing and Windows toasts when uploads finish or fail\n- **History** - every upload, failure and removal with its own icon and the error text\n- **Polish** - smoother tab, page and press animations across every screen\n- **Faster captions** - the caption builder now runs in Rust (verified identical)\n- Settings cleaned up: Google Drive and Narration moved out of your way\n- Update checks now land right here"
+}
